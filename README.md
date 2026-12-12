@@ -1,7 +1,5 @@
 # My-Backend — Node.js REST API
 
-Repo: **ENG-AHMEDHUS/My-Backend**
-
 REST API backend with MVC-style structure: controllers, routes, models, middleware, uploads, utils.
 
 ## ✨ Features
@@ -39,5 +37,3 @@ data/ uploads/ utils/
 index.js package.json
 ```
 
-## 👤 Author
-Ahmed Hussein — [@ENG-AHMEDHUS](https://github.com/ENG-AHMEDHUS)
