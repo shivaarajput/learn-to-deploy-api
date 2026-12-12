@@ -22,7 +22,7 @@ const mongoose = require("mongoose");
 
 const httpStatusText = require("./utils/httpstatustext");
 
-const url=process.env.MONGO_URL;
+const url=process.env.MONGODB_URI;
 
 mongoose.connect(url)
 .then(() => console.log("connected to the database successfully"))
